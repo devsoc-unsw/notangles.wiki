@@ -1,6 +1,4 @@
-# Development Environment
-
-## Our files and packages
+# Our files and packages
 
 Recommend vscode editor. Works really fkcing well with typescript. Enable auto-fix/auto-format on save.
 Recommended extensions:
@@ -46,32 +44,32 @@ Husky
 - https://github.com/typicode/husky
 
 
-## Squashing commits
+# Squashing commits
 
 Squash commits when merging to clean up commit history.
 
 https://github.blog/2016-04-01-squash-your-commits/
 
-## Docker
+# Docker
  
 One container for the server (including database)
 
-## Testing
+# Testing
 
 https://jestjs.io/
 
 https://github.com/testing-library/react-testing-library
 
-## Dependabot
+# Dependabot
 
 Keeps your packages up to date. Creates PR on 
 
 https://dependabot.com/
 
 
-## Storybook
+# Storybook
 
 https://storybook.js.org/
 
 
-## Deployment?
+# Deployment?
