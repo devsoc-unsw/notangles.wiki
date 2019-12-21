@@ -1,14 +1,12 @@
-# Development Practices
+# General
  
-## General
- 
-### Modularise functions
+## Modularise functions
  
 Modularise functions. If your file or function is getting too big, break it up <3
  
 Keep branches short and focused. If refactor work is needed, finish that off in a another branch first. Makes code reviews less painful, get things merged in faster.
  
-### Branch Names
+## Branch Names
  
 Follow branch name convention:
  
@@ -19,9 +17,9 @@ e.g. frontend/#69/adding-cool-box
 No spaces - use dashes.
 No capitalisation.
  
-## React
+# React
  
-### File structure
+## File structure
  
 Note we have components and view as separate folders. Components are for reusable components, view is for describing the actual page layout.
  
@@ -42,7 +40,7 @@ Note we have components and view as separate folders. Components are for reusabl
  
 ```
  
-### Component structure
+## Component structure
  
 ```
 import React, { FunctionComponent } from 'react'
@@ -61,7 +59,7 @@ export { MyComponent } // named exports and named imports
  
 ```
  
-### No arrow functions in jsx
+## No arrow functions in jsx
  
 The view (jsx part) shouldn't contain logic. Keep them separate for readbility.
  
@@ -82,9 +80,9 @@ const MyComponent = () => {
  
 ```
  
-## Typescript
+# Typescript
  
-### Use interface to define objects. Use types for everything else. Interfaces has extra functionality such as (extends) which helps with objects.
+## Use interface to define objects. Use types for everything else. Interfaces has extra functionality such as (extends) which helps with objects.
 ```
 interfaces
 GOOD:
@@ -104,7 +102,7 @@ type TimePeriod = {
 type ClassData = NormalClassData | SpecialClassData
 ```
  
-### Explicit Typing
+## Explicit Typing
  
 Everything should be typed fully. Don't rely on typescript type inferrence (typescript inferrence is great)
  
@@ -115,7 +113,7 @@ const dog: string | number = cat()
  
 ```
  
-### Arrow functions ONLY (unless you have to use `this`)
+## Arrow functions ONLY (unless you have to use `this`)
 GOOD: 
 ```
 const foo = (): bar => {...}
@@ -129,7 +127,7 @@ function foo() {...}
  
  
  
-### Function args as objects (named parameters)
+## Function args as objects (named parameters)
  
 This is to enforce that the arguments you pass into a function have the exact same names. This is to prevent accidentally mis-ordering your arguments.
  
