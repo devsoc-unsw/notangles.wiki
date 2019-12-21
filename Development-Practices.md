@@ -12,7 +12,7 @@ Keep branches short and focused. If refactor work is needed, finish that off in 
  
 Follow branch name convention:
  
-<module>/#<ticket-number>/description
+`<module>/#<ticket-number>/description`
  
 e.g. frontend/#69/adding-cool-box
  
