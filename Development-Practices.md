@@ -118,7 +118,7 @@ const dog: string | number = cat()
 ### Arrow functions ONLY (unless you have to use `this`)
 GOOD: 
 ```
-const foo = () => {...}
+const foo = (): bar => {...}
 ```
  
 BAD: 
