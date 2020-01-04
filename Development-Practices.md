@@ -104,7 +104,7 @@ type ClassData = NormalClassData | SpecialClassData
  
 ## Explicit Typing
  
-Everything should be typed fully. Don't rely on typescript type inferrence (typescript inferrence is great)
+It's okay to not explicitly type variables/objects if it is obvious what type they are. If it's not obviously clear, then you should be typing them explicitly:
  
 ```
 const cat = (): string | number => {...}
