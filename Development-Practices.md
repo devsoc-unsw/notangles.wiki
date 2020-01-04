@@ -101,6 +101,23 @@ type TimePeriod = {
 // type unions, type intersections, conditional, generic types
 type ClassData = NormalClassData | SpecialClassData
 ```
+
+## Interface Function Signatures
+
+Prefer non-arrow function signatures for interfaces (for syntax formatting & slightly nicer readibility)
+
+```
+GOOD:
+interface MyInterface {
+   name: string
+   addNumbers(num1: number, num2: number): number
+}
+
+BAD:
+interface MyInterface {
+   name: string
+   addNumbers: (num1: number, num2: number) => number
+}
  
 ## Explicit Typing
  
