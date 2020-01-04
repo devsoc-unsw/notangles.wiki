@@ -176,4 +176,12 @@ const foo = (arg1: string, arg2: string, arg3: boolean): string => {...}
 ```
 
 ## Functional Practices
-    
+Aim for functional practices since its cleaner
+
+use `map`, `filter`, `some`, `every` etc. over `for` loops
+
+`_.chain` is neat, allows you to chain multiple lodash functions together
+
+Aim for pure functions, no mutations and should only depend on parameters
+
+If it gets overly complex with functional style, feel free to fall back to cleanest solution
