@@ -118,7 +118,8 @@ interface MyInterface {
    name: string
    addNumbers: (num1: number, num2: number) => number
 }
- 
+```
+
 ## Explicit Typing
  
 It's okay to not explicitly type variables/objects if it is obvious what type they are. If it's not obviously clear, then you should be typing them explicitly:
@@ -173,5 +174,6 @@ BAD:
 ```
 const foo = (arg1: string, arg2: string, arg3: boolean): string => {...}
 ```
- 
+
+## Functional Practices
     
